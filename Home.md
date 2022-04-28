@@ -1,0 +1,8 @@
+Welcome to the deepika wiki!
+Customer retention is one of the primary growth pillars for products with a subscription-based business model. Competition is tough in the SaaS market where customers are free to choose from plenty of providers even within one product category. Several bad experiences – or even one – and a customer may quit. And if droves of unsatisfied customers churn at a clip, both material losses and damage to reputation would be enormous.
+
+Customer Attrition is a tendency of customers to abandon a brand and stop being a paying client of a particular business. The percentage of customers that discontinue using a company’s products or services during a particular time period is called a customer attrition rate. One of the ways to calculate a churn rate is to divide the number of customers lost during a given time interval by the number of acquired customers and then multiply that number by 100 percent. For example, if you got 150 customers and lost three last month, then your monthly churn rate is 2 percent.
+
+Impact of customer churn on businesses-
+Well, churn is bad. But how exactly does it affect company performance in the long run?
+Don’t underestimate the impact of even a tiny percentage of churn, “In a subscription-based business, even a small rate of monthly/quarterly churn will compound quickly over time. Just 1 percent monthly churn translates to almost 12 percent yearly churn.
